@@ -1,0 +1,49 @@
+/* Additive styles for Research, Experience and project tags.
+   Keep the existing static/style.css completely unchanged. */
+#research,#experience,#projects {scroll-margin-top:95px}
+#research {background:var(--base-color)}
+.research-list,.experience-list {max-width:950px;margin:0 auto}
+.research-list {display:grid;gap:15px}
+.research-card {background:#fffdf9;border:1px solid rgba(87,71,58,.16);border-radius:12px;padding:21px 24px;box-shadow:0 3px 12px rgba(87,71,58,.05)}
+.research-topline {display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 18px;color:#65675d;font-size:12px;margin-bottom:9px}
+.research-card h3 {font-family:'Rubik',sans-serif;font-weight:700;font-size:18px;line-height:1.4;color:var(--dark-brown);margin:0 0 6px}
+.research-card p {color:var(--dark-brown);font-size:14px;line-height:1.65;margin:0 0 10px}
+.research-card p:last-child {margin-bottom:0}
+.research-card .research-role {color:#6d6c62;font-size:13px}
+.research-links {display:flex;gap:16px;flex-wrap:wrap;margin-top:10px;font-size:13px}
+.research-links a,.project-links a {color:#496540;text-underline-offset:3px}
+.experience-entry {border-bottom:1px solid rgba(87,71,58,.24)}
+.experience-entry:first-child {border-top:1px solid rgba(87,71,58,.24)}
+.experience-entry>summary {list-style:none;display:grid;grid-template-columns:145px minmax(0,1fr) 28px;align-items:start;gap:18px;padding:20px 8px;cursor:pointer}
+.experience-entry>summary::-webkit-details-marker{display:none}
+.experience-entry>summary:focus-visible {outline:2px solid var(--accent-color);outline-offset:3px}
+.experience-date {color:#77786e;font-size:13px;padding-top:3px}
+.experience-main {display:flex;flex-direction:column;gap:2px;line-height:1.5}
+.experience-main strong {font-weight:700;color:var(--dark-brown)}
+.experience-role {font-size:13px;color:#67675f}
+.experience-toggle {font-size:23px;line-height:1;color:var(--accent-color);text-align:right}
+.experience-entry[open] .experience-toggle {transform:rotate(45deg)}
+.experience-description {padding:0 36px 19px 171px;color:var(--dark-brown);font-size:14px;line-height:1.65}
+.experience-description p {margin:0 0 8px}
+.experience-description a{color:#496540;text-underline-offset:3px}
+.tech-tags {display:flex;flex-wrap:wrap;gap:6px;margin-top:13px;margin-bottom:15px}
+.tech-tags span {font-size:11px;padding:4px 9px;background:#edf1e8;color:#48633f;border:1px solid #d5dfcd;border-radius:16px}
+#projects .card {height:100%;display:flex;flex-direction:column}
+#projects .card-body {display:flex;flex-direction:column}
+#projects .project-links {display:flex;flex-wrap:wrap;gap:15px;font-size:13px;margin-top:auto;padding-top:8px}
+#projects .card-text {font-size:14px;line-height:1.6}
+.cinematica-preview {height:200px;border-radius:12px 12px 0 0;background:radial-gradient(circle at 25% 40%,#789087 0%,transparent 32%),radial-gradient(circle at 78% 65%,#b48d82 0%,transparent 27%),#313f43;color:#f2eee7;display:flex;align-items:center;justify-content:center;letter-spacing:.12em;font-weight:700;font-size:22px}
+@media(max-width:700px){.experience-entry>summary{grid-template-columns:1fr 28px;gap:5px 10px}.experience-date{grid-column:1;grid-row:1}.experience-main{grid-column:1;grid-row:2}.experience-toggle{grid-column:2;grid-row:1/3}.experience-description{padding:0 15px 18px}.research-card{padding:18px}}
+@media(prefers-reduced-motion:reduce){.experience-toggle{transition:none}}
+
+/* Two columns for four selected projects on desktop and tablet. */
+@media (min-width: 768px) {
+  #projects .card { max-width: 100%; }
+}
+
+/* Make the entire project card open its primary website (or GitHub for
+   Recyclifi, which has no confirmed live website). Bootstrap's
+   .stretched-link provides the full-card clickable area. */
+#projects .card {position:relative;cursor:pointer}
+#projects .project-links a:not(.stretched-link) {position:relative;z-index:2}
+#projects .card:focus-within {outline:2px solid var(--accent-color);outline-offset:3px}
