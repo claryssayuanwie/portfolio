@@ -33,8 +33,9 @@ const factDetails = {
   `,
   interests: `
     <h4>Interests</h4>
-    <p>I am passionate about using tech — especially AI — to improve other fields. I've worked at startups and published <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4989842" style="text-decoration:none"><strong style="color:var(--accent-color)">research</strong></a> on how we can continue to develop current practices.</p>
-    <p>I also love connecting with transfer students and joining student clubs!</p>
+    <p> I'm passionate about exploring how technology — especially AI — can be applied to problems across different fields. I've worked at startups in software engineering and product design, and contributed to research in data analytics, natural language processing, and AI reasoning.</p>
+    <p> My research interests include AI reasoning, model evaluation, and AI alignment. I am extremely curious about why AI systems sometimes fail and want to explore how we can build better, more reliable models that preserve human autonomy and values.</p>
+    <p>Outside of tech, I love video editing, reading dystopian novels, and connecting with other transfer students!</p>
   `
 };
 const popupOverlay = document.getElementById('popup-overlay');
