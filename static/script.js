@@ -34,7 +34,7 @@ const factDetails = {
   interests: `
     <h4>Interests</h4>
     <p> I'm passionate about exploring how technology — especially AI — can be applied to problems across different fields. I've worked at startups in software engineering and product design, and contributed to research in data analytics, natural language processing, and AI reasoning.</p>
-    <p> My research interests include AI reasoning, model evaluation, and AI alignment. I am extremely curious about why AI systems sometimes fail and want to explore how we can build better, more reliable models that preserve human autonomy and values.</p>
+    <p> My research interests include AI reasoning, model evaluation, applied AI, and human-AI interaction. I am extremely curious about why AI systems sometimes fail and want to explore how we can build better, more reliable models that preserve human autonomy and values.</p>
     <p>Outside of tech, I love video editing, reading dystopian novels, and connecting with other transfer students!</p>
   `
 };
